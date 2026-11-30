@@ -1,6 +1,6 @@
 [
   {
-    "mobilistenVersion": "9.0.4",
+    "mobilistenVersion": "9.1.0",
     "mobilistenCallsVersion": "0.1.6",
     "minSdkVersion": "23",
     "targetSdkVersion": "35"

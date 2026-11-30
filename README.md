@@ -53,7 +53,7 @@ Add the SDK to your app-level `build.gradle` file, and then click **Sync Now**. 
 ```kotlin
 // app/build.gradle.kts
 dependencies {
-    implementation("com.zoho.salesiq:mobilisten:9.0.4")
+    implementation("com.zoho.salesiq:mobilisten:9.1.0")
     implementation("com.zoho.salesiq:mobilisten-calls:0.1.6") // Optional: voice calls
 }
 ```
